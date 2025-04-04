@@ -29,5 +29,5 @@ Para o desenvolvimento do projeto, serem utilizadas as seguintes tecnologias:
 * PHP
 * Typescript 
 * Tailwindcss
-* MySQL
+* noSQL
 
