@@ -1,5 +1,3 @@
-## Video de Apresentação
-
 ## O Tema do Sistema
 No cenário atual, muitos artistas enfrentam dificuldades para divulgar seus trabalhos de forma organizada e profissional. Redes sociais, embora populares, não são plataformas ideais para exibição de portfólios, pois dificultam a busca por trabalhos específicos e podem restringir o alcance devido a algoritmos. Além disso, plataformas como DeviantArt e ArtStation perderam parte de seu público devido ao excesso de conteúdo gerado por inteligência artificial e a políticas que nem sempre protegem os interesses dos artistas.
 
@@ -27,6 +25,7 @@ A proposta do ArtHive visa transformar a maneira como artistas expõem e gerenci
 * **Incentivo à arte independente**: Criando um espaço dedicado à valorização do trabalho autoral.
 
 ## Requisitos Técnicos
+Para o desenvolvimento do projeto, serem utilizadas as seguintes tecnologias:
 * PHP
 * Typescript 
 * Tailwindcss
