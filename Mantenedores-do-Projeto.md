@@ -1,16 +1,14 @@
 ## Sobre esta página
-Esta página lista os mantenedores do projeto ArtHive, descrevendo suas funções e contribuições. Caso precise entrar em contato com a equipe, veja as informações abaixo.
+Esta página lista os mantenedores do projeto ArtHive, descrevendo a equipe de desenvolvimento. Caso precise entrar em contato com a equipe, veja as informações abaixo.
 
 
 ## Equipe de Desenvolvimento
 
 ### 👤 Mauro Henrique G. Kachutski
-* Função: Desenvolvimento Full Stack
+![Teste](https://avatars.githubusercontent.com/u/87343122?v=4)
 * Contato: [GitHub](https://github.com/malware171)
-* Contribuições: A definir.
 ***
 
 ### 👤 Diogo Nery de Abreu
-* Função: Desenvolvimento Full Stack
+
 * Contato: [GitHub](https://github.com/diogooabreu) 
-* Contribuições: A definir.
