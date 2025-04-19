@@ -10,5 +10,5 @@ Esta página lista os mantenedores do projeto ArtHive, descrevendo a equipe de d
 ***
 
 ### 👤 Diogo Nery de Abreu
-
+![Design sem nome](https://github.com/user-attachments/assets/11286019-f04b-46eb-bfcc-1cfa76c732bc)
 * Contato: [GitHub](https://github.com/diogooabreu) 
