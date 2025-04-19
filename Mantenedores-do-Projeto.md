@@ -5,7 +5,7 @@ Esta página lista os mantenedores do projeto ArtHive, descrevendo a equipe de d
 ## Equipe de Desenvolvimento
 
 ### 👤 Mauro Henrique G. Kachutski
-![Teste](https://avatars.githubusercontent.com/u/87343122?v=4)
+![Design sem nome](https://github.com/user-attachments/assets/abe0322f-bfa3-4be2-8250-e10f51f37c0d)
 * Contato: [GitHub](https://github.com/malware171)
 ***
 
