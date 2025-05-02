@@ -1,3 +1,6 @@
+## Apresentação
+https://youtu.be/jusvXj3N3mk
+
 ## Sobre o Modelo do Banco
 
 O banco de dados do ArtHive foi desenvolvido para dar suporte completo ao fluxo de pedidos de arte. Ele garante que o sistema consiga gerenciar usuários, obras, pedidos, pagamentos e a comunicação entre cliente e artista de forma organizada e eficiente.
