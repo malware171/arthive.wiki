@@ -14,5 +14,6 @@ ArtHive é uma plataforma web desenvolvida para oferecer aos artistas um espaço
 **4 -** [Autenticação](https://github.com/malware171/arthive/wiki/4.-Autenticação)
 
 **5 -** [CRUD](https://github.com/malware171/arthive/wiki/5.CRUD-Arthive)
+**6 -** [Relaçoes 1xN](https://github.com/malware171/arthive/wiki/6.Rela%C3%A7%C3%B5es-1xN)
 
 
